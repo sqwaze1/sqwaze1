@@ -1,5 +1,5 @@
 {
- "key": "a720b23d",
+ "key": "89e626fe",
  "stars": 0,
  "contributions": 102,
  "repos": 5,
@@ -109,9 +109,13 @@
    {
     "c": 2,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
